@@ -1,6 +1,6 @@
 
 Welcome to the Prompt Engineering Pathway Development Program! 
-Hosted by Generative AI Nexus Prompt Engineering Pathway (GAINPEP) programs Founders Priscilla Nuñez.
+Hosted by Generative AI Nexus Prompt Engineering Pathway (GAINPEP) programs Founder: Priscilla Nuñez.
 
 Prompts are used in AI interactions to guide the user's input and help the AI understand what information is being requested. They can be simple, like a question asking for a user's name, or more complex, like a series of questions to gather data for a customer service chatbot.
 
